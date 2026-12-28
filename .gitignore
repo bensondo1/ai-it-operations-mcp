@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.log
+*.key
+mcp.local.json
+.claude/
+.env
+revoke.txt
+*.local.json

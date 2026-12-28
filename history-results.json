@@ -1,0 +1,82 @@
+[
+  {
+    "source": "UCI 498, anonymized ServiceNow history, DOI 10.24432/C57S4H",
+    "opening_month": null,
+    "states": {
+      "Closed": 24918
+    },
+    "incidents": 24918,
+    "reassigned": 11369,
+    "reopened": 275,
+    "valid_close_intervals": 24918,
+    "median_hours_to_close": 145.87
+  },
+  {
+    "source": "UCI 498, anonymized ServiceNow history, DOI 10.24432/C57S4H",
+    "group_by": "priority",
+    "total_groups": 4,
+    "groups": [
+      {
+        "label": "1 - Critical",
+        "incidents": 270,
+        "reassigned": 158,
+        "reopened": 0,
+        "valid_close_intervals": 270,
+        "median_hours_to_close": 205.86
+      },
+      {
+        "label": "2 - High",
+        "incidents": 408,
+        "reassigned": 255,
+        "reopened": 5,
+        "valid_close_intervals": 408,
+        "median_hours_to_close": 173.1
+      },
+      {
+        "label": "3 - Moderate",
+        "incidents": 23466,
+        "reassigned": 10663,
+        "reopened": 268,
+        "valid_close_intervals": 23466,
+        "median_hours_to_close": 145.48
+      },
+      {
+        "label": "4 - Low",
+        "incidents": 774,
+        "reassigned": 293,
+        "reopened": 2,
+        "valid_close_intervals": 774,
+        "median_hours_to_close": 129.53
+      }
+    ]
+  },
+  {
+    "source": "UCI 498, anonymized ServiceNow history, DOI 10.24432/C57S4H",
+    "groups": [
+      {
+        "reassignments": "0",
+        "incidents": 13549,
+        "reassigned": 0,
+        "reopened": 62,
+        "valid_close_intervals": 13549,
+        "median_hours_to_close": 121.25
+      },
+      {
+        "reassignments": "1",
+        "incidents": 6238,
+        "reassigned": 6238,
+        "reopened": 63,
+        "valid_close_intervals": 6238,
+        "median_hours_to_close": 182.72
+      },
+      {
+        "reassignments": "2+",
+        "incidents": 5131,
+        "reassigned": 5131,
+        "reopened": 150,
+        "valid_close_intervals": 5131,
+        "median_hours_to_close": 317.32
+      }
+    ]
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "source": "Synthetic GLPI training tickets",
+  "ticket_summary": {
+    "as_of_utc": "2026-06-30 17:00:00",
+    "topics": [
+      {
+        "topic": "VPN",
+        "total": 415,
+        "active": 43,
+        "overdue": 15
+      },
+      {
+        "topic": "Email",
+        "total": 325,
+        "active": 33,
+        "overdue": 12
+      },
+      {
+        "topic": "Wi-Fi",
+        "total": 244,
+        "active": 22,
+        "overdue": 11
+      },
+      {
+        "topic": "Access",
+        "total": 203,
+        "active": 19,
+        "overdue": 11
+      },
+      {
+        "topic": "Printer",
+        "total": 194,
+        "active": 25,
+        "overdue": 13
+      },
+      {
+        "topic": "Hardware",
+        "total": 119,
+        "active": 8,
+        "overdue": 5
+      }
+    ],
+    "total": 1500,
+    "active": 150,
+    "overdue": 67
+  },
+  "overdue_tickets": {
+    "as_of_utc": "2026-06-30 17:00:00",
+    "tickets": [
+      {
+        "id": 191,
+        "topic": "Wi-Fi",
+        "title": "Wi-Fi connected without internet",
+        "priority": 5,
+        "minutes_late": 2356
+      },
+      {
+        "id": 451,
+        "topic": "Access",
+        "title": "Account locked",
+        "priority": 5,
+        "minutes_late": 2043
+      },
+      {
+        "id": 391,
+        "topic": "Printer",
+        "title": "Printer shows offline",
+        "priority": 5,
+        "minutes_late": 1720
+      },
+      {
+        "id": 421,
+        "topic": "Printer",
+        "title": "Print queue stalled",
+        "priority": 5,
+        "minutes_late": 1719
+      },
+      {
+        "id": 1391,
+        "topic": "VPN",
+        "title": "VPN sign-in fails",
+        "priority": 5,
+        "minutes_late": 1448
+      }
+    ]
+  },
+  "previous_fixes": {
+    "topic": "VPN",
+    "fixes": [
+      {
+        "title": "VPN drops after sleep",
+        "resolution": "Updated the VPN client and tested reconnect after sleep.",
+        "cases": 188,
+        "example_id": 2
+      },
+      {
+        "title": "VPN sign-in fails",
+        "resolution": "Renewed the expired device certificate and verified sign-in.",
+        "cases": 184,
+        "example_id": 5
+      }
+    ]
+  }
+}
